@@ -1,0 +1,11 @@
+# Compilation outputs
+*.exe
+
+# Libraries
+lib/
+*.dll
+
+# VS Code
+.vscode/
+
+
